@@ -98,7 +98,7 @@
                 <Variations>
                     <Item>
                         <!-- use the bronze smelter model for the brass smelter -->
-    					<Filename>data/base/graphics/celtic/buildings/production/heavy/bronze/heavy_bronze.cfg</Filename>
+                        <Filename>data/base/graphics/celtic/buildings/production/heavy/bronze/heavy_bronze.cfg</Filename>
                     </Item>
                 </Variations>
             </Object>

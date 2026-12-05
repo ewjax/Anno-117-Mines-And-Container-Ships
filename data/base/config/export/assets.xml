@@ -31,10 +31,12 @@
     2000101380  Container Ship - Pente (NavalUnit)
     2000101381  Container Ship - Trireme (NavalUnit)
     2000101382  Container Ship - Quinquereme (NavalUnit)
+    2000101383  War Ship - Liburna (NavalUnit)
 
     2000101390  Ship Configuration - Container Ship - Penteconter (ShipConfiguration)
     2000101391  Ship Configuration - Container Ship - Trireme (ShipConfiguration)
     2000101392  Ship Configuration - Container Ship - Quinquereme (ShipConfiguration)
+    2000101393  Ship Configuration - War Ship - Liburna (ShipConfiguration)
 
     ========================================================================================== -->
 
