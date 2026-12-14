@@ -1,3 +1,5 @@
+@echo off
+echo ==================================================================================================================
 
 set MOD_DIR=[Gameplay] Mines and Container Ships (ewjax)
 set SOURCE_BASE_DIR=D:\dev\Anno-117

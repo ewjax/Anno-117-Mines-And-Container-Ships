@@ -17,7 +17,7 @@
             <Object>
                 <Variations>
                     <Item>
-                        <Filename>data\ewjax\base\graphics\roman\units\ships\ewjax_ship_01\ewjax_ship_01.cfg</Filename>
+                        <Filename>data\ewjax\base\graphics\roman\units\ships\ship_01\ship_01.cfg</Filename>
                     </Item>
                 </Variations>
             </Object>
@@ -570,9 +570,6 @@
                 <MilitaryShipPoints>60</MilitaryShipPoints>
                 <TradeShipPoints>6</TradeShipPoints>
             </MilitaryScoreRating>
-            <Text>
-                <OasisId>2000101383</OasisId>
-            </Text>
 
         </Values>
     </Asset>
